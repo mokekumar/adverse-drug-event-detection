@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment below if you don't want to push data or model files
+ data/
+ *.pkl
+ models/qwen_ade_adapter/tokenizer.json
